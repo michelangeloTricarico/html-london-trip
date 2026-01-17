@@ -1,9 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Viaggio a Londra</title>
+    <meta name="author" content="Michelangelo Tricarico">
+    <meta name="release" content="V0.1.0">
+    <meta name="release data" content="17/01/2026">
 </head>
 <body>
     <!-- Header with title 1 and images -->
@@ -12,7 +15,7 @@
         <img src="img/pexels-bill-emrich-230794-0.jpg" alt="London Eye 1"> <!-- Used to set 1 image -->
         <img src="img/pexels-bill-emrich-230794-1.jpg" alt="London Eye 2"> <!-- Used to set 2 image -->
         <img src="img/pexels-bill-emrich-230794-2.jpg" alt="London Eye 3"> <!-- Used to set 3 image -->
-        <br>
+        <hr>
     </header>
     <!-- html script body -->
     <main>
@@ -42,15 +45,16 @@
                         <td>Biglietto Aereo</td> <!-- Value second column -->
                         <td>120€</td> <!-- Value third column -->
                     </tr>
-                    <tfoot> <!-- Table footer-->
-                        <tr> <!-- Fifth raw -->
-                            <td>Totale</td> <!-- Value first column -->
-                            <td colspan="2" align="right">360€</td> <!-- Value in column 2 and 3 merge with colspan attribute and value align in right -->
-                        </tr>
-                    </tfoot>
                 </tbody>
+                <tfoot> <!-- Table footer-->
+                    <tr> <!-- Fifth raw -->
+                        <td>Totale</td> <!-- Value first column -->
+                        <td colspan="2" align="right">360€</td> <!-- Value in column 2 and 3 merge with colspan attribute and value align in right -->
+                    </tr>
+                </tfoot>   
             </table>
-            <br>
+            <hr>
+        </section>
         <section id="cose_da_fare"> <!-- Things to do section -->
             <h2>Cose da fare</h2> <!-- Subtitle for second subsection-->
             <ul> <!-- List initialization -->
@@ -59,15 +63,38 @@
                 <li> Ascoltare un artista di strada a Covent Garden &#9745;</li> <!-- Third list item-->
                 <li> Mangiare il tipico fish and chips inglese &#9746;</li> <!-- Fourth list item-->
             </ul>
-
+            <hr>
         </section>
+        <section id="info_utili"> <!-- Info section -->
+            <h2>Le info utili</h2> <!-- Subtitle for third subsection -->
+            <ol> <!-- Numerical list initialization -->
+                <li>Numeri utili di emergenza <!-- First list item in numerical list-->
+                    <ul> <!-- Point list initialization -->
+                        <li><strong>999</strong> - Emergenza</li> <!-- First list item in point list refered to numerical list poin 1, telephon number in bold with strong tag-->
+                        <li><strong>101</strong> - Numero polizia</li> <!-- Second list item in point list refered to numerical list poin 1, telephon number in bold with strong tag-->
+                        <li><strong>111</strong> - Numero assistenza medica</li> <!-- Third list item in point list refered to numerical list poin 1, telephon number in bold with strong tag-->
+                    </ul>
+                </li>
+                <li>Hotel <!-- Second list item in numerical list-->
+                    <ul><!-- Point list initialization -->
+                        <li><strong>Nome hotel</strong>: Buckingham Palace</li> <!-- First list item in point list refered to numerical list poin 2, hotel info in bold with strong tag-->
+                        <li><strong>Indirizzo hotel</strong>: Westminster, London SW1A 1AA, Regno Unito</li><!-- Second list item in point list refered to numerical list poin 2, hotel info in bold with strong tag-->
+                    </ul>
+                </li>
+                <li>Aereo<!-- Third list item in numerical list-->
+                    <ul><!-- Point list initialization -->
+                        <li><strong>Volo di Andata</strong>: YI234X, ore 9.30 da Milano Malpensa</li> <!-- First list item in point list refered to numerical list poin 3, fly info in bold with strong tag-->
+                        <li><strong>Volo di Ritorno</strong>: YI236X, ore 18.30 da London Heathrow</li> <!-- Second list item in point list refered to numerical list poin 3, fly info in bold with strong tag-->
+                    </ul> 
+                </li>   
+            </ol>
+            <hr>
         </section>
-
-
+        <section id="le_foto"> <!-- Photo section -->
+        <h2>Le mie foto</h2> <!-- Subtitle for fourth subsection -->
+        <img src="img/evening-tower-bridge-and-river-thames-london_u-L-P2QVZJ0.jpg" alt="Town Bridge London"> <!-- Used to set 1 image -->
+        <img src="img/london-400x400-compressor_0.jpg" alt="London River"> <!-- Used to set 2 image -->
+        </section>
     </main>
-    <footer>
-
-    </footer>
-
 </body>
 </html>
